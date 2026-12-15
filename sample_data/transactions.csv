@@ -1,0 +1,6 @@
+tx_ref,tx_date,amount,currency,category,description,vendor,employee_code
+TX-10001,2026-12-01,14500.00,BDT,Meals,Client lunch in Gulshan,Gulshan Bistro,EMP-001
+TX-10002,2026-12-02,62000.00,BDT,Travel,Flight ticket Dhaka to Cox's Bazar,Biman Travel Desk,EMP-001
+TX-10003,2026-12-03,49500.00,BDT,Supplies,Office stationery split order part 1,Dhaka Office Supplies Ltd,EMP-001
+TX-10004,2026-12-03,49800.00,BDT,Supplies,Office stationery split order part 2,Dhaka Office Supplies Ltd,EMP-001
+TX-10005,2026-12-05,8500.00,BDT,Software,Monthly cloud subscription,,
